@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Narayan</a>
+        <div class="menu-icon" id="menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Education</a>
+            <a href="#">Experience</a>
+            <a href="#">Skills</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class="home-img">
+            <img src="myimg.jpg" alt="Profile Picture">
+        </div>
+        <div class="home-content">
+            <h1>Hello, I'm <span>Rohit</span></h1>
+            <h3 class="typing-text">
+                I'm a <span></span>
+            </h3>
+            <p>I am a Web Developer and Software Developer who loves creating clean, responsive and user-friendly websites. I also create tech, gaming and AI-based content on YouTube and work as a Script Writer for creative stories. I enjoy learning new technologies and building projects that solve real-world problems.</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+            <a href="#" class="btn">Hire Me</a>
+        </div>
+    </section>
+    <script>
+        const menuIcon = document.getElementById('menu-icon');
+        const nav = document.querySelector('nav');
+
+        menuIcon.onclick = () => {
+            nav.classList.toggle('active');
+
+            // Change hamburger to X icon
+            if (nav.classList.contains('active')) {
+                menuIcon.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                menuIcon.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        };
+    </script>
+
+
+</body>
+</html>
